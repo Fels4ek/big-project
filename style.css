@@ -1,0 +1,123 @@
+body {
+    background-color: rgb(162, 162, 238)
+}
+
+h1 { 
+    text-align: center;
+    background-color: rgb(109, 135, 255);
+    text-transform: uppercase;
+    padding: 10px;
+}
+
+img{
+    width: 550px;
+    border: 10px double blue;
+    margin: 30px; 
+}
+
+.four-img {
+    border-bottom: 10px double black
+}
+
+.two-img {
+    border-top-left-radius: 300px 150px;
+}
+
+a {
+    color: blue;
+    text-decoration: none;
+    font-style: italic;
+}
+
+ul {
+    color: rgb(7, 7, 248);       
+}
+
+.underline-item {
+    text-decoration: underline;
+}
+
+.day-list {
+    color:rgb(108, 221, 255);
+    list-style: circle;
+}
+
+    span {
+        color:rgb(184, 107, 255);
+        font-weight: bold;
+    }
+
+.border-text {
+    border-top: 3px solid blue;
+    border-right: 3px dashed azure;
+    border-bottom: 2px dotted limegreen;
+    border-left: 4px double orangered;
+}
+
+.text-color {
+    color:brown;
+}
+
+.last-img {
+    width: 300px;
+    border: 3px solid rgb(204, 255, 127);
+    vertical-align: middle;
+}
+
+.last-item {
+    color:blanchedalmond;
+    background-color: rgb(25, 4, 44);
+}
+
+ol {
+    list-style-position: inside;
+}
+
+.right {
+    border: 4px solid rgb(5, 222, 238);
+    text-align: right;
+    padding-bottom: 100px;
+    padding-top: 100px;
+    background: linear-gradient(to right,rgb(131, 131, 233),rgb(226, 118, 226));
+}
+
+div {
+    background-color: rgb(0, 0, 119);
+}
+
+.bluee {
+    color: rgb(36, 36, 255);
+      border: 1px solid greenyellow;
+}
+
+.holla {
+    color: red;
+    list-style-position: inside;
+}
+
+.lo {
+    color:rgb(21, 163, 116);
+    font-size: 20px;
+}
+
+.good {
+    list-style: none;
+    color: blue;
+    font-size: 23px;
+    text-shadow: 5px 5px 3px rgb(1, 148, 1);
+}
+
+div img {
+    width: 300px;
+    border: none;
+    margin: 0px;
+    height: 200px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.border-image {
+    border: 10px solid rgb(32, 32, 255);
+    box-sizing: border-box;
+}
+
